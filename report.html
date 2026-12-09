@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="Creative Discipleship Report" />
+        <title>Creative Discipleship Report</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <link href="css/styles.css" rel="stylesheet" />
+        <style>
+            :root { --paper: #f2eee5; --ink: #20201e; --muted: #6f6b62; --accent: #a76643; --dark: #242321; }
+            * { box-sizing: border-box; }
+            body { background: var(--paper); color: var(--ink); font-family: "Nunito", Arial, sans-serif; margin: 0; }
+            .report-nav { align-items: center; background: var(--dark); display: flex; justify-content: space-between; padding: 1rem clamp(1.25rem,5vw,5rem); }
+            .report-nav a { color: #f4f1ea; text-decoration: none; }
+            .report-brand { font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+            .report-back { color: #d9b47d !important; font-size: .9rem; font-weight: 700; }
+            .report-hero { display: grid; gap: 2rem; grid-template-columns: minmax(0,1.35fr) minmax(230px,.65fr); margin: 0 auto; max-width: 1200px; padding: clamp(4rem,10vw,9rem) clamp(1.5rem,5vw,4rem); }
+            .report-kicker { color: var(--accent); font-size: .8rem; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; }
+            h1 { font-family: Georgia, serif; font-size: clamp(3rem,8vw,7rem); font-weight: 400; line-height: .95; margin: 1rem 0 1.5rem; }
+            .report-intro { color: var(--muted); font-size: clamp(1rem,2vw,1.25rem); line-height: 1.7; max-width: 620px; }
+            .report-card { align-self: end; border-left: 4px solid var(--accent); padding: 1rem 1.5rem; }
+            .report-card strong { display: block; font-family: Georgia, serif; font-size: 2rem; font-weight: 400; margin-bottom: .5rem; }
+            .report-card span { color: var(--muted); font-size: .9rem; }
+            .report-document { background: var(--dark); padding: 0 clamp(1rem,4vw,4rem) 4rem; }
+            .report-document-inner { margin: 0 auto; max-width: 1200px; }
+            .report-toolbar { align-items: center; display: flex; justify-content: space-between; gap: 1rem; padding: 1.25rem 0; }
+            .report-toolbar span { color: rgba(244,241,234,.72); font-size: .9rem; }
+            .report-toolbar a { border: 1px solid #d9b47d; color: #d9b47d; padding: .65rem 1rem; text-decoration: none; }
+            .report-toolbar a:hover { background: #d9b47d; color: var(--dark); }
+            .report-viewer { background: #fff; border: 0; box-shadow: 0 1rem 3rem rgba(0,0,0,.3); display: block; height: min(82vh,1150px); min-height: 700px; width: 100%; }
+            .report-note { color: rgba(244,241,234,.72); font-size: .9rem; margin: 1rem 0 0; text-align: center; }
+            footer { background: var(--dark); color: rgba(244,241,234,.72); padding: 2rem 1rem; text-align: center; }
+            @media (max-width: 700px) { .report-nav, .report-toolbar { align-items: flex-start; flex-direction: column; } .report-hero { display: block; } .report-card { margin-top: 3rem; } .report-viewer { min-height: 560px; } }
+        </style>
+    </head>
+    <body>
+        <nav class="report-nav" aria-label="Report navigation">
+            <a class="report-brand" href="index.html">Creative Discipleship</a>
+            <a class="report-back" href="index.html">← To project</a>
+        </nav>
+        <main>
+            <header class="report-hero">
+                <div>
+                    <div class="report-kicker">Project report</div>
+                    <h1>Creative<br />Discipleship</h1>
+                    <p class="report-intro">A dedicated space for the full report, presented as a calm, readable document experience. Browse every page below or open the report in a new tab.</p>
+                </div>
+                <div class="report-card"><strong>Full report</strong><span>Scroll, zoom, search, and navigate the complete PDF.</span></div>
+            </header>
+            <section class="report-document" aria-labelledby="report-document-heading">
+                <div class="report-document-inner">
+                    <div class="report-toolbar">
+                        <span id="report-document-heading">Creative Discipleship Report</span>
+                        <a href="creative-discipleship-report.pdf" target="_blank" rel="noopener">Open PDF in a new tab ↗</a>
+                    </div>
+                    <iframe class="report-viewer" src="creative-discipleship-report.pdf#view=FitH" title="Creative Discipleship Report PDF">
+                        <p>Your browser cannot display the PDF inline. <a href="creative-discipleship-report.pdf">Open the complete report PDF</a>.</p>
+                    </iframe>
+                    <p class="report-note">Use the PDF viewer controls to zoom, search, or move between pages.</p>
+                </div>
+            </section>
+        </main>
+        <footer>Creative Discipleship Report</footer>
+    </body>
+</html>

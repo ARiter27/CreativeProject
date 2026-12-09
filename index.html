@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="Creative Discipleship Project" />
+        <title>Creative Discipleship Project</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <link href="css/styles.css" rel="stylesheet" />
+        <style>
+            :root { --ink: #f4f1ea; --muted: rgba(244,241,234,.72); --accent: #c9a86a; --dark: #151515; }
+            body { background: var(--dark); color: var(--ink); font-family: "Nunito", Arial, sans-serif; }
+            .project-nav { align-items: center; background: rgba(21,21,21,.94); border-bottom: 1px solid rgba(244,241,234,.12); display: flex; justify-content: space-between; padding: 1rem clamp(1.25rem,5vw,5rem); position: sticky; top: 0; z-index: 10; }
+            .project-nav a { color: var(--ink); text-decoration: none; }
+            .project-brand { font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+            .project-link { color: var(--accent) !important; font-size: .9rem; font-weight: 700; }
+            .project-hero { margin: 0 auto; max-width: 1100px; padding: clamp(4rem,10vw,8rem) 1.5rem clamp(2.5rem,6vw,5rem); text-align: center; }
+            .project-kicker { color: var(--accent); font-size: .8rem; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; }
+            .project-hero h1 { font-size: clamp(2.5rem,7vw,5.75rem); letter-spacing: .04em; margin: 1rem 0; text-transform: uppercase; }
+            .project-hero p { color: var(--muted); font-size: clamp(1rem,2vw,1.25rem); margin: 0 auto; max-width: 680px; }
+            .document-section { background: #242321; padding: 0 clamp(1rem,4vw,4rem) 4rem; }
+            .document-wrap { margin: 0 auto; max-width: 1200px; }
+            .document-toolbar { align-items: center; display: flex; justify-content: space-between; gap: 1rem; padding: 1.25rem 0; }
+            .document-toolbar span { color: var(--muted); font-size: .9rem; }
+            .document-toolbar a { border: 1px solid var(--accent); color: var(--accent); padding: .65rem 1rem; text-decoration: none; }
+            .document-toolbar a:hover { background: var(--accent); color: var(--dark); }
+            .pdf-viewer { background: #fff; border: 0; box-shadow: 0 1rem 3rem rgba(0,0,0,.3); display: block; height: min(80vh,1100px); min-height: 700px; width: 100%; }
+            .document-note { color: var(--muted); font-size: .9rem; margin: 1rem 0 0; text-align: center; }
+            footer { color: var(--muted); padding: 2rem 1rem; text-align: center; }
+            @media (max-width: 600px) { .project-nav { align-items: flex-start; flex-direction: column; gap: .5rem; } .document-toolbar { align-items: flex-start; flex-direction: column; } .pdf-viewer { min-height: 560px; } }
+        </style>
+    </head>
+    <body id="page-top">
+        <nav class="project-nav" aria-label="Main navigation">
+            <a class="project-brand" href="#page-top">Creative Discipleship</a>
+            <div>
+                <a class="project-link" href="#project-document">View the project ↓</a>
+                <a class="project-link" href="report.html" style="margin-left: 1.25rem;">Read the report ↗</a>
+            </div>
+        </nav>
+        <main>
+            <header class="project-hero">
+                <div class="project-kicker">A complete project presentation</div>
+                <h1>Creative Discipleship Project</h1>
+                <p>Explore the full project below. Scroll through every page without leaving the site.</p>
+            </header>
+            <section class="document-section" id="project-document" aria-labelledby="document-heading">
+                <div class="document-wrap">
+                    <div class="document-toolbar">
+                        <span id="document-heading">Full project document</span>
+                        <a href="creative-discipleship-project.pdf" target="_blank" rel="noopener">Open PDF in a new tab ↗</a>
+                    </div>
+                    <iframe class="pdf-viewer" src="creative-discipleship-project.pdf#view=FitH" title="Creative Discipleship Project PDF">
+                        <p>Your browser cannot display the PDF inline. <a href="creative-discipleship-project.pdf">Open the complete project PDF</a>.</p>
+                    </iframe>
+                    <p class="document-note">Use the PDF viewer controls to zoom, search, or move between pages.</p>
+                </div>
+            </section>
+        </main>
+        <footer>Creative Discipleship Project</footer>
+    </body>
+</html>
